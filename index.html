@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>SUN EMPIRE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+    }
+    header {
+      background: linear-gradient(90deg, #f59e0b, #ef4444);
+      padding: 20px;
+      font-size: 26px;
+      font-weight: bold;
+    }
+    .container {
+      padding: 20px;
+    }
+    button {
+      width: 90%;
+      max-width: 400px;
+      padding: 15px;
+      margin: 10px 0;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #1e293b;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #334155;
+    }
+    .info {
+      display: none;
+      background: #020617;
+      margin: 10px auto;
+      padding: 15px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+
+<header>SUN EMPIRE ☀️</header>
+
+<div class="container">
+
+  <button onclick="toggle('ishilad')">اشيلاد</button>
+  <div id="ishilad" class="info">
+    اشيلاد الاب الروحي لكل مشرف او عضو بأي نقابة، شخص طيب يعطي نصائح فتلاميذ الشمس،  
+    اكبر هباد بالإمبراطورية يهبد هبد مستوى امبراطوري 🗿  
+    وهو اعلى واحد سلطة بالإمبراطورية.
+  </div>
+
+  <button onclick="toggle('aizen')">ايزن</button>
+  <div id="aizen" class="info">
+    ايزن المتكبر، حله سهل جيبله رقم نادر ورح يعطيك نقابة وينفذلك طلبك 🗿  
+    وهو تاني اعلى سلطة بعد اشيلاد.
+  </div>
+
+  <button onclick="toggle('roger')">روجر</button>
+  <div id="roger" class="info">
+    محبوب الجماهير حبيب الملايين، اكبر متواضع.  
+    تسأل يرد عليك، متواضع لفل ماكس 🗿  
+    وهو ثالث اعلى سلطة بإمبراطورية الشمس.
+  </div>
+
+  <button onclick="toggle('shop')">المتجر</button>
+  <div id="shop" class="info">
+    غير متوفر حاليا بالموقع، اذا تري طلب اطلب من روجر شخصيا.
+  </div>
+
+  <button onclick="toggle('nami')">نامي</button>
+  <div id="nami" class="info">
+    احلى مزة بتاريخ مزز المزات، انسانة طيبة محبوبة، متواضعة وتحترم الكل  
+    ومابتصبع (تحت التهديد 🗿💔).
+  </div>
+
+  <button onclick="toggle('yami')">يامي</button>
+  <div id="yami" class="info">
+    والله لو عارف اقلك، ده واخد رتبة ومن لما فتحت عيني ماشفتو.
+  </div>
+
+  <button onclick="toggle('nagi')">ناغي</button>
+  <div id="nagi" class="info">
+    من اطيب خلق الله، لو شافك بمشكل يجي يساعدك على طول،  
+    مايحب يشوف حدا ينظلم، دايما يحل الامور بالراحة.  
+    رسالة مني ليك: وربي احبك ❤️
+  </div>
+
+  <button onclick="toggle('zaofan')">زاوفان</button>
+  <div id="zaofan" class="info">
+    اكيت واحد بالكرة الارضية، دوق كيوت 🗿💕  
+    حتى لو يعصب يبقى كيوت وانت تسمع كلامه.
+    <br><br>
+    <b>النقابات:</b><br>
+    • سكورتز<br>
+    • اسبادا
+  </div>
+
+</div>
+
+<script>
+  function toggle(id) {
+    const el = document.getElementById(id);
+    el.style.display = el.style.display === "block" ? "none" : "block";
+  }
+</script>
+
+</body>
+</html>
